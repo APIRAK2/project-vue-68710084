@@ -32,7 +32,23 @@ const routes = [
     path: '/gold.vue',
     name: 'gold.vue',
     component: () => import( '../views/gold.vue')
+  },
+  {
+    path: '/Show_customer',
+    name: 'Show_customer',
+    component: () => import( '../views/Show_customer.vue')
+  },
+  {
+    path: '/Show_employees',
+    name: 'Show_employees',
+    component: () => import( '../views/Show_employees.vue')
+  },
+  {
+    path: '/Register',
+    name: 'Register',
+    component: () => import( '../views/Register.vue')
   }
+  
 
 ]
 const router = createRouter({
