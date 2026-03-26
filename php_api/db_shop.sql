@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Mar 25, 2026 at 12:45 AM
+-- Generation Time: Mar 26, 2026 at 07:32 AM
 -- Server version: 10.4.27-MariaDB
 -- PHP Version: 8.1.12
 
@@ -44,9 +44,10 @@ INSERT INTO `customers` (`customer_id`, `firstName`, `lastName`, `phone`, `usern
 (1, 'สมชาย', 'ใจดี', '0812345678', 'somchai', 'pass1234'),
 (2, 'วิภา', 'สุขสันต์', '0898765432', 'wipa', 'wipa2025'),
 (3, 'John', 'Doe', '0991122334', 'johnd', 'securepwd'),
-(4, 'ไม่มานะ', 'ใจดี', '0812345678', 'nomana', 'pass1234'),
-(5, 'มานี้', 'สุขสันต์', '0898765432', 'mameee', 'wipa2025'),
-(6, 'ไปนู่น', 'ไปนั้น', '0991122334', 'gogo', 'securepwd');
+(4, 'ชาย', 'ใจดี', '0812345678', 'somchai', 'pass1234'),
+(5, 'วิภาวดี', 'สุขสันต์', '0898765432', 'wipa', 'wipa2025'),
+(6, 'Johnnydep', 'Doe', '0991122334', 'johnd', 'securepwd'),
+(7, 'ddsf', 'dsfdsf', '123543', 'dsf', '$2y$10$MZVmc6ir8swFS');
 
 -- --------------------------------------------------------
 
@@ -68,10 +69,10 @@ CREATE TABLE `employees` (
 --
 
 INSERT INTO `employees` (`emp_id`, `full_name`, `department`, `salary`, `active`, `created_at`) VALUES
-('EMP001', 'สมชาย ใจดี', 'IT', '35000.00', 1, '2026-03-24 23:42:27'),
-('EMP002', 'สมหญิง ดีงาม', 'บัญชี', '28000.00', 1, '2026-03-24 23:42:27'),
-('EMP003', 'อนันต์ สุขใจ', 'การตลาด', '25000.00', 0, '2026-03-24 23:42:27'),
-('EMP004', 'สุดา พรมดี', 'ทรัพยากรบุคคล', '32000.00', 1, '2026-03-24 23:42:27');
+('EMP001', 'สมชาย ใจดี', 'IT', '35000.00', 1, '2026-03-24 17:45:29'),
+('EMP002', 'สมหญิง ดีงาม', 'บัญชี', '28000.00', 1, '2026-03-24 17:45:29'),
+('EMP003', 'อนันต์ สุขใจ', 'การตลาด', '25000.00', 0, '2026-03-24 17:45:29'),
+('EMP004', 'สุดา พรมดี', 'ทรัพยากรบุคคล', '32000.00', 1, '2026-03-24 17:45:29');
 
 --
 -- Indexes for dumped tables
@@ -97,7 +98,7 @@ ALTER TABLE `employees`
 -- AUTO_INCREMENT for table `customers`
 --
 ALTER TABLE `customers`
-  MODIFY `customer_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `customer_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

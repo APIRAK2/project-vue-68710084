@@ -9,7 +9,7 @@ header("Access-Control-Allow-Headers: Content-Type, Authorization");
 $host = "localhost";
 $username = "root";
 $password = "";
-$dbname = "db_shop";
+$dbname = "db_shop1";
 
 
 try {
